@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Ayos",
+    "slug": "ayos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#F8F7F2" },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
